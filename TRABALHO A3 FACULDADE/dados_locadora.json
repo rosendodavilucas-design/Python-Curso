@@ -1,0 +1,68 @@
+{
+    "veiculos": [
+        {
+            "placa": "ABC1D23",
+            "modelo": "Onix",
+            "ano": 2022,
+            "valor_diaria": 100.0,
+            "status": "Disponível",
+            "marca": "Chevrolet",
+            "categoria": "Econômico",
+            "passageiros": 5,
+            "cambio": "Manual",
+            "combustivel": "Flex"
+        },
+        {
+            "placa": "DEF4G56",
+            "modelo": "Corolla",
+            "ano": 2023,
+            "valor_diaria": 180.0,
+            "status": "Disponível",
+            "marca": "Toyota",
+            "categoria": "Sedan",
+            "passageiros": 5,
+            "cambio": "Automático",
+            "combustivel": "Flex"
+        },
+        {
+            "placa": "HIJ7K89",
+            "modelo": "Creta",
+            "ano": 2024,
+            "valor_diaria": 220.0,
+            "status": "Disponível",
+            "marca": "Hyundai",
+            "categoria": "SUV",
+            "passageiros": 5,
+            "cambio": "Automático",
+            "combustivel": "Flex"
+        },
+        {
+            "placa": "LMN1O23",
+            "modelo": "Strada",
+            "ano": 2023,
+            "valor_diaria": 200.0,
+            "status": "Disponível",
+            "marca": "Fiat",
+            "categoria": "Picape",
+            "passageiros": 5,
+            "cambio": "Manual",
+            "combustivel": "Flex"
+        },
+        {
+            "placa": "AVC5423",
+            "modelo": "CHEVROLET",
+            "ano": 2005,
+            "valor_diaria": 300.0,
+            "status": "Disponível",
+            "marca": "ONIX",
+            "categoria": "Sedan",
+            "passageiros": 4,
+            "cambio": "Manual",
+            "combustivel": "Gasolina"
+        }
+    ],
+    "clientes": [],
+    "colaboradores": [],
+    "locacoes": [],
+    "proximo_codigo": 1
+}
